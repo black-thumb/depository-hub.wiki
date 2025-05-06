@@ -1,62 +1,60 @@
-**BankSystem** is an open-source web project where users can create bank accounts, transfer money, create payment cards, pay with them or directly through their account, etc.
-It supports connecting multiple banks together through the _CentralApi_. This allows money to be securely transferred between **separate instances of BankSystem** running on different machines.
+# Depository Hub
 
-## Project links
+**Depository Hub** is an open-source web application that allows users to create and manage bank accounts, transfer funds, generate payment cards, and make payments using these cards or directly from their accounts. It is designed to connect multiple banking systems via the _CentralApi_, enabling secure financial transactions between different instances of **Depository Hub** deployed on various machines.
 
-We have set up a network of two BankSystem instances and one [[DemoShop]], connected through a _CentralApi_. This network supports all BankSystem functionality, including [[Global transfers|Money transfers#Global--worldwide-transfers]], [[Direct payments]] and [[Card payments|Cards#Purchases]].
+## Documentation
 
-|Project |Address
-|-|-
-|**DemoShop** |https://banksystem-demoshop.herokuapp.com/
-|**Test Bank 1** <br><br> **Transfer details:** <br> * Bank name - _Bank system_ <br> * Bank country - _Germany_ <br> * Bank code - _ABC_ |https://banksystem-1.herokuapp.com/
-|**Test Bank 2** <br><br> **Transfer details:** <br> * Bank name - _Bank system 2_ <br> * Bank country - _Netherlands_ <br> * Bank code - _CBA_ |https://banksystem-2.herokuapp.com/
+### [Getting Started](https://github.com/black-thumb/depository-hub/wiki/Getting-started)
+> **This page provides crucial information on configuring Depository Hub and the CentralApi.**
 
-All of these projects have a demo account already registered:
+Depository Hub comprises two core components: the web application for bank account management and the _CentralApi_, which securely links different instances of Depository Hub across machines. This enables processing of [global transfers](https://github.com/black-thumb/depository-hub/wiki/Money-transfers#Global--worldwide-transfers), [card payments](https://github.com/black-thumb/depository-hub/wiki/Cards#Purchases), and [direct payments](https://github.com/black-thumb/depository-hub/wiki/Direct-payments).
 
-| Email                 | Password 
-|-----------------	|----------
-| test@test.com         | Test123$
+## Project Links
 
-Additionally, all bank accounts created have an initial balance of €500 for demonstration purposes.
+We've established a network connecting two Depository Hub instances with a [DemoShop](https://github.com/black-thumb/depository-hub/wiki/DemoShop) through the _CentralApi_. This network supports all the features of Depository Hub, including [Global Transfers](https://github.com/black-thumb/depository-hub/wiki/Money-transfers#global--worldwide-transfers), [Direct Payments](https://github.com/black-thumb/depository-hub/wiki/Direct-payments), and [Card Payments](https://github.com/black-thumb/depository-hub/wiki/Cards#purchases).
 
-### P.S We kindly ask you not to enable Two Factor Auth in the demo accounts so that all users can log in and see the different sections and functionalities.
+| Project | Address |
+|---------|---------|
+| **DemoShop** | [https://depositoryhub-demoshop.com/](https://depositoryhub-demoshop.com/) |
+| **Test Bank 1** <br><br> **Transfer details:** <br> * Bank name - _Depository Hub_ <br> * Bank country - _Germany_ <br> * Bank code - _ABC_ | [https://depositoryhub-1.com/](https://depositoryhub-1.com/) |
+| **Test Bank 2** <br><br> **Transfer details:** <br> * Bank name - _Depository Hub 2_ <br> * Bank country - _Netherlands_ <br> * Bank code - _CBA_ | [https://depositoryhub-2.com/](https://depositoryhub-2.com/) |
 
-## Wiki pages
+All the above projects feature demo accounts with pre-registered credentials:
 
-### [[Getting started]]
->**This page contains important information on how to properly configure BankSystem and CentralApi.**
+| Email                 | Password  |
+|-----------------------|-----------|
+| test@test.com          | Test123$  |
 
-BankSystem consists of two base components - the bank web application and the _CentralApi_, which securely connects banks running on separate machines together to process [[transfers between different banks|Money transfers#Global--worldwide-transfers]], [[card payments|Cards#Purchases]] and [[direct payments|Direct payments]].
+Furthermore, each created bank account is preloaded with a starting balance of €500 for demonstration purposes.
 
-### [[Bank accounts]]
-Bank accounts hold information about their owner, balance, transactions, date of creation, etc.
+### [Bank Accounts](https://github.com/black-thumb/depository-hub/wiki/Bank-accounts)
+Bank accounts store essential details like the account holder's information, account balance, transaction history, creation date, and more.
 
-### [[Money transfers]]
-BankSystem supports two types of money transfers - internal and global / worldwide.
+### [Money Transfers](https://github.com/black-thumb/depository-hub/wiki/Money-transfers)
+Depository Hub supports two types of money transfers: internal transfers and global/wide-area transfers.
 
-### [[Cards]]
-Cards are used for making purchases on other websites using the _CentralApi_.
+### [Cards](https://github.com/black-thumb/depository-hub/wiki/Cards)
+Cards can be used to make purchases on external websites via the _CentralApi_.
 
-### [[Direct payments]]
-Direct payments are a way to securely pay on websites directly through a bank account without the need to provide card details.
+### [Direct Payments](https://github.com/black-thumb/depository-hub/wiki/Direct-payments)
+Direct payments enable secure transactions directly from bank accounts, eliminating the need for card details on external platforms.
 
-### [[DemoShop]]
-DemoShop is an example web application implementing direct and card payments.
+### [DemoShop](https://github.com/black-thumb/depository-hub/wiki/DemoShop)
+DemoShop is an example web application that implements both direct and card payment systems.
 
-### [[User settings]]
+### [User Settings](https://github.com/black-thumb/depository-hub/wiki/User-settings)
 
-### [[Bank administration]]
+### [Bank Administration](https://github.com/black-thumb/depository-hub/wiki/Bank-administration)
 
 ***
-### Project information
 
-**Used technologies:**
+**Technologies Used:**
 * C#
 * ASP.NET Core
 * ASP.NET Core MVC
 * ASP.NET Core Web API
 * Entity Framework Core
-* Asymmetric & hybrid encryption
+* Asymmetric & Hybrid Encryption
 * jQuery
 * AJAX
 * HTML
@@ -64,6 +62,3 @@ DemoShop is an example web application implementing direct and card payments.
 * Bootstrap
 
 ***
-## Development Timeline Visualization
-### [Video:](https://youtu.be/3Vm7BcysBVc)
-[![](https://img.youtube.com/vi/3Vm7BcysBVc/hqdefault.jpg)](https://youtu.be/3Vm7BcysBVc)
